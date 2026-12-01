@@ -1,3 +1,3 @@
-FROM node:26.13.1-alpine
+FROM node:26.14.0-alpine
 
 RUN npm up -g
