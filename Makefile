@@ -89,6 +89,12 @@ laravel-optimize-clear:
 laravel-queue-listen:
 	docker compose exec php-fpm php artisan queue:listen
 
+laravel-up:
+	docker compose exec php-fpm php artisan up
+
+laravel-down:
+	docker compose exec php-fpm php artisan down
+
 sh:
 	docker compose exec php-fpm sh
 
