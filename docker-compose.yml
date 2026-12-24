@@ -78,7 +78,6 @@ services:
       - ./.env
     ports:
       - ${VITE_PORT}:${VITE_PORT}
-      - "3000:3000"
     volumes:
       - ./.docker/certs:/etc/nginx/certs:ro
       - ./app:/app
